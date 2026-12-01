@@ -132,8 +132,7 @@ export default function CFAModal({
           type="button"
           onClick={onClose}
           className="absolute right-5 top-5 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-[#C9A227]/60 bg-black/70 text-[#C9A227] transition-colors hover:bg-[#C9A227] hover:text-black"
-          aria-label="Fermer la fenêtre"
-        >
+          aria-label="Fermer la fenêtre">
           <X className="h-6 w-6" />
         </button>
 
@@ -154,7 +153,7 @@ export default function CFAModal({
               </span>
             </h2>
 
-            <p className="mx-auto max-w-3xl leading-relaxed text-[#A8A9AD]">
+            <p className="w-full leading-relaxed text-[#A8A9AD]">
               Des interventions complémentaires peuvent être construites avec
               l’équipe pédagogique afin d’approfondir les méthodes de travail,
               la compréhension technique et la préparation des apprentis aux

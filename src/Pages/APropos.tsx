@@ -15,29 +15,33 @@ export default function AProposPage() {
       <Navbar />
 
       {/* Hero À propos — portraits cinématographiques en miroir */}
-      <section className="relative min-h-[760px] overflow-hidden bg-[#050505] lg:min-h-[calc(100svh-156px)]">
+<section className="relative min-h-[760px] overflow-hidden bg-[#050505] lg:min-h-[calc(100svh-156px)]">
       
-      {/* Fond principal */}
-      <div className="absolute inset-0 bg-[#070707]" />
+  {/* Fond principal */}
+  <div className="absolute inset-0 bg-[#070707]" />
       
-      {/* Texture légère — sans grand trou noir au centre */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(35,35,35,0.42)_0%,rgba(15,15,15,0.32)_48%,rgba(5,5,5,0.78)_100%)]"/>
+    {/* Texture légère — sans grand trou noir au centre */}
+    <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(35,35,35,0.42)_0%,rgba(15,15,15,0.32)_48%,rgba(5,5,5,0.78)_100%)]"/>
 
       {/* =========================
           VERSION TABLETTE / DESKTOP
       ========================== */}
       <div className="absolute inset-0 hidden justify-center md:flex">
+  
         <div className="relative h-full w-full max-w-[1700px]">
+  
           {/* Portrait gauche — original */}
           <div
-            className="absolute inset-y-0 left-0 w-[44%] overflow-hidden"
-            style={{
-              WebkitMaskImage:"linear-gradient(to right, black 0%, black 68%, transparent 100%)",
-              maskImage:"linear-gradient(to right, black 0%, black 68%, transparent 100%)",}}>
+           className="absolute inset-y-0 left-0 w-[44%] overflow-hidden"
+           style={{
+            WebkitMaskImage:"linear-gradient(to right, black 0%, black 68%, transparent 100%)",
+            maskImage:"linear-gradient(to right, black 0%, black 68%, transparent 100%)",}}>
 
             <img src="/images/about/about-portrait.jpg"
               alt="" aria-hidden="true"
-              className="absolute bottom-0 left-[4%] h-[92%] w-auto max-w-none object-contain opacity-75 blur-[0.4px] lg:left-[8%] lg:h-[96%]"/>
+              className="absolute bottom-0 left-[4%] h-[92%] w-auto max-w-none object-contain opacity-75 blur-[0.4px] lg:left-[8%] lg:h-[96%]"
+            />
+
           </div>
 
           {/* Portrait droit — miroir */}
@@ -48,27 +52,36 @@ export default function AProposPage() {
               maskImage:"linear-gradient(to left, black 0%, black 68%, transparent 100%)",}}>
             <img src="/images/about/about-portrait.jpg" 
               alt="" aria-hidden="true"
-              className="absolute bottom-0 right-[4%] h-[92%] w-auto max-w-none -scale-x-100 object-contain opacity-75 blur-[0.4px] lg:right-[8%] lg:h-[96%]"/>
+              className="absolute bottom-0 right-[4%] h-[92%] w-auto max-w-none -scale-x-100 object-contain opacity-75 blur-[0.4px] lg:right-[8%] lg:h-[96%]"
+            />
+
           </div>
+        
         </div>
+      
       </div>
 
       {/* =========================
           VERSION MOBILE
       ========================== */}
       <div className="absolute inset-0 md:hidden">
+        
         <img
           src="/images/about-portrait.jpg"
           alt="" aria-hidden="true"
-          className="absolute bottom-0 left-1/2 h-[84%] w-auto max-w-none -translate-x-1/2 object-contain opacity-60 blur-[0.4px]"/>
-
+          className="absolute bottom-0 left-1/2 h-[84%] w-auto max-w-none -translate-x-1/2 object-contain opacity-60 blur-[0.4px]"
+        />
+        
         {/* Assombrissement latéral mobile */}
         <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/10 to-black/55" />
 
         {/* Lisibilité au centre sans cacher complètement la photo */}
-        <div
-          className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.12)_0%,rgba(0,0,0,0.18)_42%,rgba(0,0,0,0.58)_100%)]"/>
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.12)_0%,rgba(0,0,0,0.18)_42%,rgba(0,0,0,0.58)_100%)]">
+          
+        </div>
+      
       </div>
+
 
       {/* Voile central desktop beaucoup plus léger */}
       <div className="absolute inset-0 hidden md:block bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.18)_0%,rgba(0,0,0,0.12)_26%,rgba(0,0,0,0.08)_48%,rgba(0,0,0,0.24)_76%,rgba(0,0,0,0.45)_100%)]"/>
