@@ -1,13 +1,9 @@
-import {
-  useRef,
-  useState,
-  type PointerEvent,
-} from "react";
+import {useRef, useState,type PointerEvent,} from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const developments = [
   {
-    title: "Outil pour faisceaux électriques",
+    title: "Outil sur mesure",
     image: "/images/prep-dev/wiring-twister-plan.png",
     alt: "Plan technique d’un outil circulaire pour faisceaux électriques",
   },
@@ -17,9 +13,9 @@ const developments = [
     alt: "Modélisation 3D d’un support de relais pour moto",
   },
   {
-    title: "Platine de support",
+    title: "Platine de support moteur",
     image: "/images/prep-dev/platine-support-plan.png",
-    alt: "Plan technique d’une platine de support",
+    alt: "Plan technique d’une platine de support moteur",
   },
   {
     title: "Application sur moto d’endurance",
