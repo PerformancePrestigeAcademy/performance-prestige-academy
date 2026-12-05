@@ -16,7 +16,7 @@ export default function ContactBanner({ fixed = true }: ContactBannerProps) {
       <div className="absolute inset-0 -z-10 checkered-accent opacity-20 pointer-events-none" />
 
       {/* Partie gauche */}
-      <div className="flex items-center gap-3 sm:gap-5 shrink-0">
+      <div className="flex items-center justify-center sm:justify-start gap-3 sm:gap-5 shrink-0 w-full lg:w-auto text-center sm:text-left">
         <div className="hidden sm:flex gap-1 -skew-x-[25deg]">
           <span className="w-2 h-12 bg-[#C9A227]" />
           <span className="w-2 h-12 bg-[#C9A227]" />
