@@ -16,8 +16,7 @@ export default function HeroPage({
   scrollTarget = "objectif"
 }: HeroPageProps) {
     return (
-<section className="relative isolate flex items-center justify-center overflow-hidden min-h-[420px] lg:min-h-0 lg:h-full">
-  <div className="absolute inset-0">
+<section className="relative isolate flex items-center justify-center overflow-hidden min-h-[420px] lg:min-h-0 lg:h-full">  <div className="absolute inset-0">
     <img
       src={image}
       alt="Hero background"
@@ -47,8 +46,7 @@ export default function HeroPage({
 
        <a
        href={`#${scrollTarget}`}
-       className="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"
-       >
+       className="absolute bottom-4 sm:bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"       >
        <ChevronDown className="w-8 h-8" />
        </a>
 

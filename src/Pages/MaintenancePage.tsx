@@ -55,8 +55,8 @@ export default function MaintenancePage() {
   {/* CARTES DE NAVIGATION */}
   <section
     id="maintenance"
-    className="scroll-mt-32 py-20 bg-[#0A0A0A] lg:py-0 lg:min-h-0 lg:flex lg:items-stretch lg:overflow-hidden"
-  >
+    
+    className="scroll-mt-32 pt-0 pb-20 bg-[#0A0A0A] lg:py-0 lg:min-h-0 lg:flex lg:items-stretch lg:overflow-hidden">
     <div className="w-full h-full px-0">
 
       <div className="relative isolate grid grid-cols-1 sm:grid-cols-2 lg:flex h-full min-h-0 overflow-hidden bg-black border-y border-[#C9A227] w-full">

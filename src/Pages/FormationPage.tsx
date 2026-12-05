@@ -59,7 +59,8 @@ return (<div className="min-h-screen pb-14 bg-[#0A0A0A] text-white">
   {/* Choisissez votre parcours */}
 
   <section id="objectif"
-    className="scroll-mt-32 py-20 bg-[#0A0A0A] lg:py-0 lg:min-h-0 lg:flex lg:items-stretch lg:overflow-hidden">
+    
+className="scroll-mt-32 pt-0 pb-20 bg-[#0A0A0A] lg:py-0 lg:min-h-0 lg:flex lg:items-stretch lg:overflow-hidden">
     
     <div className="w-full h-full px-0">
 
