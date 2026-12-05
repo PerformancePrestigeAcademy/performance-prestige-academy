@@ -24,7 +24,7 @@ export default function ContactBanner({ fixed = true }: ContactBannerProps) {
         </div>
 
         <div>
-          <h2 className="font-racing font-bold italic text-xl sm:text-2xl xl:text-3xl text-white whitespace-nowrap">
+          <h2 className="font-racing font-bold italic text-xl sm:text-2xl xl:text-3xl text-white whitespace-nowrap text-center sm:text-left">
             UN PROJET ?
           </h2>
 
