@@ -101,8 +101,9 @@ function Hero() {
 function ServicePanels() {
   return (
     <section
-      id="services"
-      className="relative isolate grid grid-cols-1 sm:grid-cols-2 lg:flex h-full lg:h-[calc(100%+44px)] min-h-0 overflow-hidden bg-black border-y border-[#C9A227]">
+  id="services"
+  className="relative isolate grid grid-cols-1 sm:grid-cols-2 lg:flex h-full lg:h-[calc(100%+44px)] min-h-0 overflow-hidden bg-black border-y border-[#C9A227] pb-28 lg:pb-0"
+>
 
       {SERVICES.map((service, index) => (
         <div
