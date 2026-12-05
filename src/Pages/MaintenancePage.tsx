@@ -42,7 +42,7 @@ export default function MaintenancePage() {
 <main className="lg:h-[calc(100svh-100px)] lg:min-h-0 lg:grid lg:grid-rows-[55%_minmax(0,1fr)] lg:overflow-hidden">
 
   {/* HERO */}
- <div className="min-h-0 overflow-hidden [&>section>div:nth-child(2)]:pt-28 sm:[&>section>div:nth-child(2)]:pt-32 lg:[&>section>div:nth-child(2)]:pt-0 [&>section]:!h-full [&>section]:!min-h-0 [&>section]:!max-h-full">
+ <div className="min-h-0 overflow-hidden lg:[&>section]:!h-full lg:[&>section]:!min-h-0 lg:[&>section]:!max-h-full">
     <HeroPage
       surTitre="MAINTENANCE"
       titre="PRENDRE SOIN"
