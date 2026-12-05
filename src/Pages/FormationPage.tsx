@@ -43,7 +43,7 @@ return (<div className="min-h-screen pb-14 bg-[#0A0A0A] text-white">
   {/* Premier écran : Hero + navigation + bandeau légal */}
   <main className="lg:h-[calc(100svh-100px)] lg:min-h-0 lg:grid lg:grid-rows-[55%_minmax(0,1fr)] lg:overflow-hidden">
     
-    <div className="min-h-0 overflow-hidden [&>section]:!h-full [&>section]:!min-h-0 [&>section]:!max-h-full">
+    <div className="min-h-0 overflow-hidden pt-28 sm:pt-32 lg:pt-0 [&>section]:!h-full [&>section]:!min-h-0 [&>section]:!max-h-full">
       
       <HeroPage
         surTitre="FORMATIONS"
@@ -949,7 +949,7 @@ return (<div className="min-h-screen pb-14 bg-[#0A0A0A] text-white">
 
     <div className="text-center mt-20">
       <button type="button" onClick={() => setIsCFAModalOpen(true)} 
-       className="group relative overflow-hidden inline-flex items-center justify-between w-full sm:w-auto min-w-[360px] h-[72px] px-7 rounded-2xl font-sans text-black border border-
+       className="group relative overflow-hidden inline-flex items-center justify-between w-full max-w-[340px] sm:w-auto sm:max-w-none min-w-0 sm:min-w-[360px] h-[56px] sm:h-[72px] px-4 sm:px-7 rounded-2xl font-sans text-black border border-
        [#E8B83E] bg-gradient-to-b from-[#FFF0A6] via-[#E8AC22] to-[#98600A] shadow-[0_3px_8px_rgba(0,0,0,0.65),0_0_14px_rgba(218,158,25,0.25),inset_0_2px_3px_rgba(255,255,255,0.85),
        inset_0_-3px_5px_rgba(83,43,0,0.65)] transition-all duration-300 hover:brightness-110 active:scale-[0.99]">
 
@@ -995,7 +995,7 @@ return (<div className="min-h-screen pb-14 bg-[#0A0A0A] text-white">
         pédagogique ? Échangeons ensemble sur votre projet.
       </p>
 
-      <a href="/contact" className="group relative overflow-hidden inline-flex items-center justify-between w-full sm:w-auto min-w-[360px] h-[72px] px-7 rounded-2xl font-sans text-black border border-[#E8B83E] bg-gradient-to-b from-[#FFF0A6] via-[#E8AC22] to-[#98600A] shadow-[0_3px_8px_rgba(0,0,0,0.65),0_0_14px_rgba(218,158,25,0.25),inset_0_2px_3px_rgba(255,255,255,0.85),inset_0_-3px_5px_rgba(83,43,0,0.65)] transition-all duration-300 hover:brightness-110 active:scale-[0.99]">
+      <a href="/contact" className="group relative overflow-hidden inline-flex items-center justify-between w-full max-w-[340px] sm:w-auto sm:max-w-none min-w-0 sm:min-w-[360px] h-[56px] sm:h-[72px] px-4 sm:px-7 rounded-2xl font-sans text-black border border-[#E8B83E] bg-gradient-to-b from-[#FFF0A6] via-[#E8AC22] to-[#98600A] shadow-[0_3px_8px_rgba(0,0,0,0.65),0_0_14px_rgba(218,158,25,0.25),inset_0_2px_3px_rgba(255,255,255,0.85),inset_0_-3px_5px_rgba(83,43,0,0.65)] transition-all duration-300 hover:brightness-110 active:scale-[0.99]">
 
         {/* 1. Reflet brillant supérieur */}
         <span className="absolute inset-x-1 top-[2px] h-[38%] rounded-t-xl bg-gradient-to-b from-white/65 via-white/20 to-transparent pointer-events-none" />
