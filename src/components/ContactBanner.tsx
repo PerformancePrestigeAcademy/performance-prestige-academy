@@ -24,7 +24,7 @@ export default function ContactBanner({ fixed = true }: ContactBannerProps) {
         </div>
 
         <div>
-          <h2 className="font-racing font-bold italic text-xl sm:text-2xl xl:text-3xl text-white whitespace-nowrap text-center sm:text-left">
+          <h2 className="font-racing font-bold italic text-xl sm:text-2xl xl:text-3xl text-white whitespace-nowrap text-center sm:text-left leading-none">
             UN PROJET ?
           </h2>
 
@@ -47,7 +47,7 @@ export default function ContactBanner({ fixed = true }: ContactBannerProps) {
       {/* Bouton contact */}
       <Link
         to="/contact"
-        className="group relative inline-flex items-center justify-center gap-3 sm:gap-4 border-2 border-[#C9A227] text-white font-racing font-bold text-xs sm:text-sm xl:text-base tracking-wider px-5 sm:px-8 xl:px-12 py-2.5 sm:py-4 transition-all duration-300 hover:bg-[#C9A227] hover:text-black shrink-0"
+        className="group relative inline-flex items-center justify-center gap-3 sm:gap-4 border-2 border-[#C9A227] text-white font-racing font-bold text-xs sm:text-sm xl:text-base tracking-wider px-5 sm:px-8 xl:px-12 py-2 sm:py-4 transition-all duration-300 hover:bg-[#C9A227] hover:text-black shrink-0"
         style={{ clipPath: "polygon(7% 0,100% 0,93% 100%,0 100%)" }}
       >
         <Mail className="w-5 h-5 sm:w-6 sm:h-6" />
