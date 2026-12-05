@@ -30,7 +30,7 @@ export default function HeroPage({
     
 
       {/* Contenu */}
-      <div className="relative z-10 text-center">
+      <div className="relative z-10 text-center pt-28 sm:pt-32 lg:pt-0">
 
         <p className="font-racing text-base sm:text-xl tracking-[0.5em] text-[#C9A227] mb-4">
           {surTitre}
@@ -48,7 +48,7 @@ export default function HeroPage({
 
        <a
        href={`#${scrollTarget}`}
-       className="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"
+       className="absolute bottom-4 sm:bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"
        >
        <ChevronDown className="w-8 h-8" />
        </a>
