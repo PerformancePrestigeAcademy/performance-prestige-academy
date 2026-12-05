@@ -16,8 +16,7 @@ export default function HeroPage({
   scrollTarget = "objectif"
 }: HeroPageProps) {
     return (
-   <section className="relative min-h-screen flex flex-col justify-center items-center text-center overflow-hidden">
-
+<section className="relative isolate flex items-center justify-center overflow-hidden min-h-[420px] lg:min-h-0 lg:h-full">
   <div className="absolute inset-0">
     <img
       src={image}
