@@ -1,3 +1,4 @@
+
 import { ChevronDown } from "lucide-react";
 
 type HeroPageProps = {
@@ -15,17 +16,20 @@ export default function HeroPage({
   image,
   scrollTarget = "objectif"
 }: HeroPageProps) {
-    return (
-<section className="relative isolate flex items-center justify-center overflow-hidden min-h-[420px] lg:min-h-0 lg:h-full">  <div className="absolute inset-0">
-    <img
-      src={image}
-      alt="Hero background"
-      className="w-full h-full object-cover object-center opacity-80"
-    />
-    <div className="hero-overlay absolute inset-0" />
-<div className="absolute inset-0 checkered-accent opacity-20" />
-  </div>
-    
+  return (
+    <section className="relative isolate flex items-center justify-center overflow-hidden min-h-[420px] lg:min-h-[calc(55svh-55px)] lg:h-auto">
+
+      {/* Image de fond et effets visuels */}
+      <div className="absolute inset-0">
+        <img
+          src={image}
+          alt="Hero background"
+          className="w-full h-full object-cover object-center opacity-80"
+        />
+
+        <div className="hero-overlay absolute inset-0" />
+        <div className="absolute inset-0 checkered-accent opacity-20" />
+      </div>
 
       {/* Contenu */}
       <div className="relative z-10 text-center">
@@ -44,11 +48,13 @@ export default function HeroPage({
 
       </div>
 
-       <a
-       href={`#${scrollTarget}`}
-       className="absolute bottom-4 sm:bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"       >
-       <ChevronDown className="w-8 h-8" />
-       </a>
+      {/* Flèche de navigation */}
+      <a
+        href={`#${scrollTarget}`}
+        className="absolute bottom-4 sm:bottom-8 left-1/2 -translate-x-1/2 text-[#C9A227] animate-bounce"
+      >
+        <ChevronDown className="w-8 h-8" />
+      </a>
 
     </section>
   );

@@ -5,13 +5,12 @@ import SEO from "../components/SEO";
 import ContactForm from "../components/ContactForm";
 
 export default function ContactPage() {
-  return (
-    <div className="min-h-screen bg-[#0A0A0A] text-white">
+  return (<div className="min-h-screen bg-[#0A0A0A] text-white">
 
       <SEO
-  title="Contact | Performance & Prestige Academy"
-  description="Contactez Performance & Prestige Academy pour vos besoins en maintenance, diagnostic, restauration, formation ou préparation auto & moto."
-/>
+        title="Contact | Performance & Prestige Academy"
+        description="Contactez Performance & Prestige Academy pour vos besoins en maintenance, diagnostic, restauration, formation ou préparation auto & moto."
+      />
       <Navbar />
 
       <HeroPage
